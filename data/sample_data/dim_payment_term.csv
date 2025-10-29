@@ -1,0 +1,10 @@
+payment_term_id,tenant_id,payment_term_name
+demo_corp_1,demo_corp,Net 30
+demo_corp_2,demo_corp,Net 60
+demo_corp_3,demo_corp,Cash on Delivery
+acme_corp_1,acme_corp,Net 30
+acme_corp_2,acme_corp,Net 60
+acme_corp_3,acme_corp,Cash on Delivery
+tech_solutions_1,tech_solutions,Net 30
+tech_solutions_2,tech_solutions,Net 60
+tech_solutions_3,tech_solutions,Cash on Delivery

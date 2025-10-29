@@ -1,0 +1,10 @@
+business_unit_id,tenant_id,business_unit_name
+demo_corp_1,demo_corp,Finance
+demo_corp_2,demo_corp,HR
+demo_corp_3,demo_corp,IT
+acme_corp_1,acme_corp,Finance
+acme_corp_2,acme_corp,HR
+acme_corp_3,acme_corp,IT
+tech_solutions_1,tech_solutions,Finance
+tech_solutions_2,tech_solutions,HR
+tech_solutions_3,tech_solutions,IT

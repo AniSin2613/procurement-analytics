@@ -1,0 +1,6 @@
+supplier_id,supplier_name,country,supplier_tier,risk_level
+1,Acme Corp,USA,Tier 1,Low
+2,Global Tech Ltd,UK,Tier 1,Medium
+3,Asia Manufacturing,China,Tier 2,High
+4,Euro Supplies,Germany,Tier 1,Low
+5,Local Vendor,USA,Tier 3,Medium

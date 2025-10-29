@@ -1,0 +1,60 @@
+procurement-analytics/
+├── frontend/
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Dashboard.js
+│   │   │   ├── SpendAnalysis.js
+│   │   │   ├── SupplierPerformance.js
+│   │   │   ├── Navigation.js
+│   │   │   └── Login.js
+│   │   ├── contexts/
+│   │   │   ├── AuthContext.js
+│   │   │   └── DataContext.js
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── App.js
+│   │   ├── App.css
+│   │   ├── index.js
+│   │   └── index.css
+│   ├── package.json
+│   └── .env
+├── backend/
+│   ├── app/
+│   │   ├── api/
+│   │   │   ├── endpoints/
+│   │   │   │   ├── spend.py
+│   │   │   │   └── suppliers.py
+│   │   │   └── auth.py
+│   │   ├── core/
+│   │   │   ├── config.py
+│   │   │   └── security.py
+│   │   ├── data/
+│   │   │   └── olap_layer.py
+│   │   └── models/
+│   │       └── schemas.py
+│   ├── main.py
+│   ├── requirements.txt
+│   └── .env
+├── data/
+│   ├── sample_data/
+│   │   ├── dim_supplier.csv
+│   │   ├── dim_category.csv
+│   │   ├── fact_spend.csv
+│   │   └── fact_supplier_performance.csv
+│   └── schema/
+│       └── create_tables.sql
+├── deployment/
+│   ├── docker/
+│   │   ├── Dockerfile.frontend
+│   │   ├── Dockerfile.backend
+│   │   └── docker-compose.yml
+│   ├── kubernetes/
+│   │   ├── frontend-deployment.yaml
+│   │   └── backend-deployment.yaml
+│   └── terraform/
+│       ├── aws/
+│       ├── azure/
+│       └── gcp/
+└── README.md
